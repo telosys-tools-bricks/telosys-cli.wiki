@@ -4,7 +4,7 @@
 
 1) Download the ZIP file, for example 'telosys-cli-x.x.x-xxx.zip'
 
-2) Put the ZIP file in folder that is accessible from the PATH.
+2) Put the ZIP file in a folder that is accessible from the PATH.
 
 3) Unzip the file
 
