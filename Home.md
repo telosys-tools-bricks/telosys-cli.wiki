@@ -5,7 +5,9 @@ Telosys CLI allows to use the Telosys features with a simple and light Command L
 
 This tool has been developed with Java, the JVM is the only requirement to use it.
 
-Read this page for setup : [[Setup]]
+The pages below give more explanations : 
+
+[[Setup Telosys-CLI|Setup]]
 
 ## Setup
 
