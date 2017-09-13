@@ -8,14 +8,14 @@
 
 If you are under **Windows**
 
- - you can run Telosys-CLI with the 'tt.bat' 
+ - you can run Telosys-CLI with the **`tt`** command ( `tt.bat` )
 
 If you are under **Unix/Linux**
 
- - use 'chmod' to set the 'tt.sh' executable (for example 'chmod 777 tt.sh' ) 
+ - use `chmod` to set the `tt.sh` executable (for example `chmod 777 tt.sh` ) 
 
- - you can run Telosys-CLI with the 'tt.sh' 
+ - you can run Telosys-CLI with the `tt.sh`
 
- - you can also rename 'tt.sh' to 'tt' 
+ - you can also rename `tt.sh` to `tt` 
 
 
