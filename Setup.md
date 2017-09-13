@@ -1,5 +1,9 @@
 # Telosys-CLI setup
 
+## Requirements : 
+Java 7 (or +) must be installed 
+
+## Setup : 
 1) Download the ZIP file, for example 'telosys-cli-x.x.x-xxx.zip' from the download site : [[http://www.telosys.org/download/telosys-cli/]]
 
 2) Put the ZIP file in a folder that is accessible from the PATH.
