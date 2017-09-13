@@ -11,6 +11,7 @@ Most commands starts with a letter which designates the action :
 * **`"n"`** for "new" ( "creation" )
 * **`"c"`** for "check"
 * **`"i"`** for "install"
+
 and the second letter is used to specify on what the action is applied 
 * **`"m"`** for "model"
 * **`"b"`** for "bundle"
