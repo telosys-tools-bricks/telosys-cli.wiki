@@ -11,4 +11,4 @@ The pages below give more explanations :
 
 [[ Telosys-CLI User Guide |Guide]]
 
-
+[[ Telosys-CLI Configuration |Configuration]]
