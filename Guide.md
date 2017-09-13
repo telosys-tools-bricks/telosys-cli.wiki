@@ -27,6 +27,7 @@ Examples :
 * **`"eb"`** for "edit bundle"
 
 For more information about a command, just press **`"? command-name"`**
+
 Examples : 
 * **`"? nm"`** 
 * **`"? eb"`** 
