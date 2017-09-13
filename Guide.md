@@ -14,6 +14,7 @@ Most commands starts with a letter which designates the action :
 
 and the second letter is used to specify on what the action is applied 
 * **`"m"`** for "model"
+* **`"e"`** for "entity"
 * **`"b"`** for "bundle"
 * **`"t"`** for "template"
 etc
@@ -24,5 +25,10 @@ Examples :
 * **`"ib"`** for "install bundle"
 * **`"le"`** for "list entities"
 * **`"eb"`** for "edit bundle"
+
+For more information about a command, just press **`"? command-name"`**
+Examples : 
+* **`"? nm"`** 
+* **`"? eb"`** 
 
 
