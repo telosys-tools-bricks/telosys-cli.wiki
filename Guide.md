@@ -18,5 +18,11 @@ and the second letter is used to specify on what the action is applied
 * **`"t"`** for "template"
 etc
 
+Examples : 
+* **`"nm"`** for "new model"
+* **`"dm"`** for "delete model"
+* **`"ib"`** for "install bundle"
+* **`"le"`** for "list entities"
+* **`"eb"`** for "edit bundle"
 
 
