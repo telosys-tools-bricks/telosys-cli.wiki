@@ -1,4 +1,4 @@
-# Telosys-CLI setup
+# Telosys-CLI Setup
 
 ## Requirements : 
 **Java 7 (or +)** must be installed, that's all.
