@@ -7,6 +7,8 @@ This tool has been developed with Java, the JVM is the only requirement to use i
 
 The pages below give more explanations : 
 
-[[Setup Telosys-CLI|Setup]]
+[[ Telosys-CLI Setup |Setup]]
+
+[[ Telosys-CLI User Guide |Guide]]
 
 
