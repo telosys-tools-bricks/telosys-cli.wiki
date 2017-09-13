@@ -1,5 +1,5 @@
 # Telosys Command Line Interface
-[[https://github.com/lgu-lab/tmp-sandbox/blob/master/Telosys-v3-CLI.png]]
+[[http://www.telosys.org/download/images/Telosys-v3-CLI.png]]
 ## Setup
 
 1) Download the ZIP file, for example 'telosys-cli-x.x.x-xxx.zip'
