@@ -27,14 +27,14 @@ You can check it with `java -version`
 
 2) Unzip the file 
 
-  `unzip telosys-cli-x.x.x-xxx.zip`
+   `unzip telosys-cli-x.x.x-xxx.zip`
 
-3) Two shell scripts must be set executable : 
+3) Two shell scripts must be set executable 
 
-   use `chmod` to set `tt` and `tl` executable 
-
-   for example `chmod 777 tt tl`
+   `chmod 777 tt tl`
 
 4) Now you can run Telosys-CLI with the **`tt`** shell script
+
+   `tt`
 
 
