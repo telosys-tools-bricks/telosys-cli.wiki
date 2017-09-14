@@ -11,13 +11,15 @@ You can check it with `java -version`
 
    from the download site : [[http://www.telosys.org/download/telosys-cli/]]
 
-2) Save the ZIP file in a folder that is accessible from the PATH
+2) Save the ZIP file in a folder that is accessible via the PATH variable
 
    or set the PATH variable in order to use the Telosys `.bat` files from everywhere
 
 3) Unzip `telosys-cli-x.x.x-xxx.zip` with your favorite zip tool
 
 4) You can run Telosys-CLI with the **`tt`** command ( that is `tt.bat` )
+
+   **`tt`**
 
 ## Setup for Unix/Linux : 
 
@@ -35,6 +37,6 @@ You can check it with `java -version`
 
 4) Now you can run Telosys-CLI with the **`tt`** shell script
 
-   `tt`
+   **`tt`**
 
 
