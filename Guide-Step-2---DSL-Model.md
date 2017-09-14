@@ -31,5 +31,13 @@ Examples :
 
 etc
 
+### Edit an ENTITY 
+
+To define an entity you must define all its attributes, for that use the **`ee`** (Edit Entity) command.
+
+Example : 
+
+**`ee Driver`** will launch the external editor to edit the "Driver.entity" file.
+
 
  
