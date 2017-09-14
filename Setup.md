@@ -5,27 +5,35 @@
 
 You can check it with `java -version`
 
-## Setup : 
-1) Download the ZIP file, for example 'telosys-cli-x.x.x-xxx.zip' from the download site : [[http://www.telosys.org/download/telosys-cli/]]
+## Setup for Windows : 
 
-2) Put the ZIP file in a folder that is accessible from the PATH.
+1) With your browser download the ZIP file (for example 'telosys-cli-x.x.x-xxx.zip')
 
-3) Unzip the file
+  from the download site : [[http://www.telosys.org/download/telosys-cli/]]
 
-If you are under **Windows**
+2) Save the ZIP file in a folder that is accessible from the PATH
 
- - unzip `telosys-cli-x.x.x-xxx.zip` with your favorite zip tool
+  or set the PATH variable in order to use the Telosys `.bat` files from everywhere
 
- - you can run Telosys-CLI with the **`tt`** command ( `tt.bat` )
+3) Unzip `telosys-cli-x.x.x-xxx.zip` with your favorite zip tool
 
-If you are under **Unix/Linux** 
+4) You can run Telosys-CLI with the **`tt`** command ( that is `tt.bat` )
 
- - `unzip telosys-cli-x.x.x-xxx.zip`
+## Setup for Unix/Linux : 
 
- - you must set two shell scripts executable : 
+1) Download the ZIP file (for example 'telosys-cli-x.x.x-xxx.zip')
+   from the download site : [[http://www.telosys.org/download/telosys-cli/]]
 
-   use `chmod` to set `tt` and `tl` executable ( for example `chmod 777 tt tl` ) 
+2) Unzip the file 
 
- - now you can run Telosys-CLI with the **`tt`** shell script
+  `unzip telosys-cli-x.x.x-xxx.zip`
+
+3) Two shell scripts must be set executable : 
+
+   use `chmod` to set `tt` and `tl` executable 
+
+   for example `chmod 777 tt tl`
+
+4) Now you can run Telosys-CLI with the **`tt`** shell script
 
 
