@@ -39,5 +39,13 @@ Example :
 
 **`ee Driver`** will launch the external editor to edit the "Driver.entity" file.
 
+NB : Telosys cannot launch an external editor if your Operating System doesn't have a GUI, for example a Linux server without GUI. In this case you will have to edit the ".entity" files outside in a separated console.
+
+
+### Delete an entity or a model
+
+**`de Driver`** will delete the "Driver" entity
+
+**`dm cars`** will delete the "cars" model
 
  
