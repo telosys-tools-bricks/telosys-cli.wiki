@@ -27,6 +27,10 @@ You can check it with `java -version`
 
    from the download site : [[http://www.telosys.org/download/telosys-cli/]]
 
+   with a browser or with the wget command 
+
+   `wget http://www.telosys.org/download/telosys-cli/telosys-cli-x.x.x-xxx.zip`
+
 2) Unzip the file 
 
    `unzip telosys-cli-x.x.x-xxx.zip`
