@@ -14,12 +14,10 @@ If you are under **Windows**
 
  - you can run Telosys-CLI with the **`tt`** command ( `tt.bat` )
 
-If you are under **Unix/Linux**
+If you are under **Unix/Linux** you must set two shell scripts executable
 
- - use `chmod` to set the `tt.sh` executable (for example `chmod 777 tt.sh` ) 
+ - use `chmod` to set `tt` and `tl` executable ( for example `chmod 777 tt tl` ) 
 
- - you can run Telosys-CLI with the `tt.sh`
-
- - you can also rename `tt.sh` to `tt` 
+ - now you can run Telosys-CLI with the **`tt`** shell script
 
 
