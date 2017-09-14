@@ -1,4 +1,4 @@
-# Telosys-CLI User Guide
+# Telosys-CLI Commands
 
 Telosys-CLI uses a set of short commands.
 
