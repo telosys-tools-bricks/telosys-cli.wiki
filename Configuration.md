@@ -9,4 +9,5 @@ At the moment it just allows to define a specific external editor that will be o
 You can define the command to launch your favorite editor ( "Visual Source Code", "Sublime Text", "Notepad++", etc )
 
 Example for "Sublime Text" : 
+
 `EditorCommand = subl $FILE`
