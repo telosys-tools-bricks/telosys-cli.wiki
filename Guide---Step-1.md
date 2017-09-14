@@ -36,6 +36,9 @@ For that just run the **`init`** command
 
 This command creates the "TelosysTools" folder containing all the Telosys files and subfolders.
 
+### Next step
+
+The next step is about model creation.
 
 
 
