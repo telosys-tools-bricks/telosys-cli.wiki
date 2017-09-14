@@ -4,7 +4,7 @@ Telosys-CLI uses a set of short commands.
 
 Just press **`"?"`** to see all the available commands 
 
-Most commands starts with a letter which designates the action : 
+Most commands start with a letter which designates the action : 
 * **`"e"`** for "edit"
 * **`"l"`** for "list"
 * **`"d"`** for "delete"
