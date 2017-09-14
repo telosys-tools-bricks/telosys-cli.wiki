@@ -9,11 +9,11 @@ You can check it with `java -version`
 
 1) With your browser download the ZIP file (for example 'telosys-cli-x.x.x-xxx.zip')
 
-  from the download site : [[http://www.telosys.org/download/telosys-cli/]]
+   from the download site : [[http://www.telosys.org/download/telosys-cli/]]
 
 2) Save the ZIP file in a folder that is accessible from the PATH
 
-  or set the PATH variable in order to use the Telosys `.bat` files from everywhere
+   or set the PATH variable in order to use the Telosys `.bat` files from everywhere
 
 3) Unzip `telosys-cli-x.x.x-xxx.zip` with your favorite zip tool
 
