@@ -7,7 +7,7 @@ You can check it with `java -version`
 
 ## Setup for Windows : 
 
-1) With your browser download the ZIP file (for example 'telosys-cli-x.x.x-xxx.zip')
+1) With your browser download the ZIP file ('telosys-cli-x.x.x-xxx.zip')
 
    from the download site : [[http://www.telosys.org/download/telosys-cli/]]
 
