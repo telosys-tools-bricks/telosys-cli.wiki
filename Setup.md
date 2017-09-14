@@ -31,7 +31,7 @@ You can check it with `java -version`
 
    `unzip telosys-cli-x.x.x-xxx.zip`
 
-3) Two shell scripts must be set executable 
+3) Two shell scripts ( "tt" and "tl" ) must be set executable 
 
    `chmod 777 tt tl`
 
