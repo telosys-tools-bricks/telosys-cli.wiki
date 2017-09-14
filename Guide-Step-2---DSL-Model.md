@@ -1,0 +1,35 @@
+# Telosys User Guide - Step #2 - DSL Model
+
+### Create a DSL Model
+
+To create a DSL Model use the **`nm`** (New Model) command
+
+Example : 
+
+**`nm cars`** will create the "cars" DSL model 
+
+Use the **`lm`** (List Models) command to see all models defined in the current project
+
+When a new model has been created it is set as the "current model"
+
+Use the **`env`** command to see what is currently defined in the project
+
+
+### Create an ENTITY in the current model
+
+The **`le`** (List Entities) command can be used to see all the entities of the current model
+
+Obviously, at the beginning there's no entity.
+
+To create an entity use the **`ne`** (New Entity) command
+
+Examples : 
+
+**`ne Car`** will create the "Car" entity in the "cars" model
+
+**`ne Driver`** will create the "Driver" entity in the "cars" model
+
+etc
+
+
+ 
