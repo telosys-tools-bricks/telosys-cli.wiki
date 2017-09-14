@@ -34,3 +34,8 @@ Once the "home directory" is defined, you can initialize the Telosys projet.
 
 For that just run the **`init`** command
 
+This command creates the "TelosysTools" folder containing all the Telosys files and subfolders.
+
+
+
+
