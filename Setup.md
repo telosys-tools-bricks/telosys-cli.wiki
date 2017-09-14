@@ -23,7 +23,7 @@ You can check it with `java -version`
 
 ## Setup for Unix/Linux : 
 
-1) Download the ZIP file (for example 'telosys-cli-x.x.x-xxx.zip')
+1) Download the ZIP file ('telosys-cli-x.x.x-xxx.zip')
 
    from the download site : [[http://www.telosys.org/download/telosys-cli/]]
 
