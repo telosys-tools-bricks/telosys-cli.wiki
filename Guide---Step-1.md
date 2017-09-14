@@ -1,6 +1,15 @@
 # Telosys User Guide - Step #1
 
-### Set your project "home"
+### At the beginning 
+
+When Telosys-CLI starts nothing is defined ( no "home directory", no "model", no "bundle", etc...)
+
+You can use the **`env`** command to see the current Telosys environment.
+
+With the command **`h`** you can see that the "home directory" is not yet defined.
+
+
+### 1 - Set the "home directory"
 
 When Telosys-CLI starts its current directory is the directory where it has been launched
 
@@ -19,4 +28,9 @@ Examples :
 
 
 
-### Initialize the Telosys environment in your project  
+### 2 - Initialize the Telosys environment in your project  
+
+Once the "home directory" is defined, you can initialize the Telosys projet.
+
+For that just run the **`init`** command
+
