@@ -9,6 +9,6 @@ The pages below give more explanations :
 
 [[ Telosys-CLI Setup |Setup]]
 
-[[ Telosys-CLI User Guide |Guide]]
+[[ Telosys-CLI Commands |Commands]]
 
 [[ Telosys-CLI Configuration |Configuration]]
