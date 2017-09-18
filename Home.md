@@ -1,9 +1,11 @@
 # Telosys Command Line Interface
 [[http://www.telosys.org/download/images/Telosys-v3-CLI.png]]
 
-**Telosys CLI** allows to use the Telosys features with a simple and light Command Line Interface.
+**Telosys CLI** allows to use the Telosys core features with a simple and light Command Line Interface.
 
-This tool has been developed with Java, the JVM is the only requirement to use it.
+You can now generate your code with only this CLI tool (Eclipse is no longer required).
+
+It has been developed with Java, the JVM is the only requirement to use it.
 
 The pages below give more explanations : 
 
