@@ -23,10 +23,27 @@ Open a console window and enter "code"
 
 If "code" is not recognized as a valid command then is not in the "PATH" you must use the executable full path, for example : 
 
-**`EditorCommand = D:/Tools/Visual Studio Code/Product/Microsoft VS Code/code $FILE`**
+**`EditorCommand = D:/Tools/Microsoft VS Code/code $FILE`**
 
 If "code" is recognized as a valid command you can just use the short command name, for example : 
 
 **`EditorCommand = code $FILE`**
+
+---
+
+### Configuration for "Sublime Text" 
+
+Check if Sublime Text is defined in "PATH" (and hence usable from everywhere)
+
+Open a console window and enter **`"subl"`**
+
+If "subl" is not recognized as a valid command then is not in the "PATH" you must use the executable full path, for example : 
+
+**`EditorCommand = D:/Tools/SublimeText/subl.exe $FILE`**
+
+If "code" is recognized as a valid command you can just use the short command name, for example : 
+
+**`EditorCommand = subl $FILE`**
+
 
 
