@@ -11,3 +11,22 @@ You can define the command to launch your favorite editor ( "Visual Source Code"
 Example for "Sublime Text" : 
 
 `EditorCommand = subl $FILE`
+
+
+---
+
+### Configuration for "Visual Studio Code" 
+
+Check if VSCode is defined in "PATH" (and hence usable from everywhere)
+
+Open a console window and enter "code"
+
+If "code" is not recognized as a valid command then is not in the "PATH" you must use the executable full path, for example : 
+
+**`EditorCommand = D:/Tools/Visual Studio Code/Product/Microsoft VS Code/code $FILE`**
+
+If "code" is recognized as a valid command you can just use the short command name, for example : 
+
+**`EditorCommand = code $FILE`**
+
+
