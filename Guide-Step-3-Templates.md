@@ -18,7 +18,9 @@ When you have found a useful bundle for your project, you can install it with th
 
 The syntax is : **`ib bundle-name`**
 
-For more convenience, you can use only a part of the bundle name (this part must be discriminant enough to identify a single bundle). For example **`ib jaxrs1`**  to install the **`java-web-rest-jaxrs1-T300`** bundle.
+For more convenience, you can use only a part of the bundle name (this part must be discriminant enough to identify a single bundle). 
+
+For example **`ib jaxrs`**  to install the **`java-web-rest-jaxrs1-T300`** bundle.
 
 > **NB** : 
 > If you are using a proxy to access Internet, you must configure it in the project configuration file.
