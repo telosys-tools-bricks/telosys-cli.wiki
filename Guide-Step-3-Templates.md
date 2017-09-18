@@ -26,7 +26,7 @@ For example **`ib jaxrs`**  to install the **`java-web-rest-jaxrs1-T300`** bundl
 > If you are using a proxy to access Internet, you must configure it in the project configuration file.
 > Use the **`ecfg`** command to edit the configuration file and set the properties for "Network proxy configuration"
 
-Use ...
+**Other useful commands :**
 
 **`lb`** (List Bundles) to list all the bundles installed in your project
 
