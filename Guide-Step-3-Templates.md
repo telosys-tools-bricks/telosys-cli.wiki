@@ -26,13 +26,15 @@ For more convenience, you can use only a part of the bundle name (this part must
 
 Use ...
 
-**`lb`** (List Bundles) to list all the bundles installed in you project
+**`lb`** (List Bundles) to list all the bundles installed in your project
 
 **`b`** (Bundle) to show or set the current bundle
 
 **`eb`** (Edit Bundle) to edit the bundle of templates ( 'templates.cfg' ) 
 
 **`db`** (Delete Bundle) to delete a bundle 
+
+**`lt`** (List Templates) to list all the templates provided by the current bundle
 
 
 
