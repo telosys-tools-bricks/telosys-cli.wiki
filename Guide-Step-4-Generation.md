@@ -6,9 +6,9 @@ Once you have a valid model and a least a bundle of templates, you are ready to 
 
 The syntax is : **`gen entities templates [-r]`**
 
-* entities : a list of entities separated by a comma ( **` , `** ) or **`*`** for all 
+* **`entities`** : a list of entities separated by a comma ( **` , `** ) or **`*`** for all 
 
-* templates : a list of templates separated by a comma ( **` , `** ) or **`*`** for all 
+* **`templates`** : a list of templates separated by a comma ( **` , `** ) or **`*`** for all 
 
 * **` -r `** to copy the static resources provided by the bundle (if any)
 
