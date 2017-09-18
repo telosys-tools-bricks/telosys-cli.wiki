@@ -19,7 +19,7 @@ Example for "Sublime Text" :
 
 Check if VSCode is defined in "PATH" (and hence usable from everywhere)
 
-Open a console window and enter "code"
+Open a console window and enter "**`code`**"
 
 If "code" is not recognized as a valid command then is not in the "PATH" you must use the executable full path, for example : 
 
@@ -35,7 +35,7 @@ If it is recognized as a valid command you can just use the short command name, 
 
 Check if Sublime Text is defined in "PATH" (and hence usable from everywhere)
 
-Open a console window and enter **`"subl"`**
+Open a console window and enter "**`subl`**"
 
 If "subl" is not recognized as a valid command then is not in the "PATH" you must use the executable full path, for example : 
 
