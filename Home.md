@@ -17,7 +17,7 @@ User guide :
 
  1. [[ Init | Guide Step 1 Init]]
 
- 2. [[ DB Model | Guide Step 2 DB Model]]  or  [[ DSL Model |Guide Step 2 DSL Model]]
+ 2. Model :  [[ DSL Model |Guide Step 2 DSL Model]] or [[ DB Model | Guide Step 2 DB Model]] 
 
  3. [[ Templates | Guide Step 3 Templates ]]
 
