@@ -25,7 +25,7 @@ If "code" is not recognized as a valid command then is not in the "PATH" you mus
 
 **`EditorCommand = D:/Tools/Microsoft VS Code/code $FILE`**
 
-If "code" is recognized as a valid command you can just use the short command name, for example : 
+If it is recognized as a valid command you can just use the short command name, for example : 
 
 **`EditorCommand = code $FILE`**
 
@@ -41,7 +41,7 @@ If "subl" is not recognized as a valid command then is not in the "PATH" you mus
 
 **`EditorCommand = D:/Tools/SublimeText/subl.exe $FILE`**
 
-If "code" is recognized as a valid command you can just use the short command name, for example : 
+If it is recognized as a valid command you can just use the short command name, for example : 
 
 **`EditorCommand = subl $FILE`**
 
