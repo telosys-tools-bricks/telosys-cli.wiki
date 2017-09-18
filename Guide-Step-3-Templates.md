@@ -28,5 +28,11 @@ Use ...
 
 **`lb`** (List Bundles) to list all the bundles installed in you project
 
+**`b`** (Bundle) to show or set the current bundle
+
+**`eb`** (Edit Bundle) to edit the bundle of templates ( 'templates.cfg' ) 
+
+**`db`** (Delete Bundle) to delete a bundle 
+
 
 
