@@ -12,3 +12,7 @@ The pages below give more explanations :
 [[ Telosys-CLI Commands |Commands]]
 
 [[ Telosys-CLI Configuration |Configuration]]
+
+User guide : 
+
+ * [[ Init Guide-Step-1-Init]]
