@@ -15,4 +15,4 @@ The pages below give more explanations :
 
 User guide : 
 
- * [[ Init Guide-Step-1-Init]]
+ * [[ Init | Guide Step 1 Init]]
