@@ -14,7 +14,7 @@ Use **`File / Settings`**  ( or **` Ctrl + , `** ) to open the editor settings
 
 In the **`Settings`** tab select **`Install`**
 
-Enter "velocity" to search the available packages regarding the Velocity language
+Enter **"velocity"** to search the available packages regarding the Velocity language
 
 
 
