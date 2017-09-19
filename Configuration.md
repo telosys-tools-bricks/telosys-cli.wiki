@@ -12,7 +12,7 @@ You can define the command to launch your favorite editor ( "Visual Source Code"
 
 ### Configuration for "Visual Studio Code" 
 
-Check if VSCode is defined in "PATH" (and hence usable from everywhere)
+Check if **VSCode** is defined in "PATH" (and hence usable from everywhere)
 
 Open a console window and enter "**`code`**"
 
@@ -28,7 +28,7 @@ If it is recognized as a valid command you can just use the short command name, 
 
 ### Configuration for "Atom editor" 
 
-Check where Atom is installed 
+Check where **Atom** is installed 
 
 Set the executable full path, for example : 
 
@@ -38,7 +38,7 @@ Set the executable full path, for example :
 
 ### Configuration for "Sublime Text" 
 
-Check if Sublime Text is defined in "PATH" (and hence usable from everywhere)
+Check if **Sublime Text** is defined in "PATH" (and hence usable from everywhere)
 
 Open a console window and enter "**`subl`**"
 
