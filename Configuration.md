@@ -50,5 +50,17 @@ If it is recognized as a valid command you can just use the short command name, 
 
 **`EditorCommand = subl $FILE`**
 
+---
+
+### Configuration for "Notepad++ editor" 
+
+Check where **Notepad++** is installed 
+
+Set the executable full path, for example : 
+
+**`EditorCommand = C:/Program Files (x86)/Notepad++/notepad++.exe $FILE`**
+
+---
+
 
 
