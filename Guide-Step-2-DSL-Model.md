@@ -15,11 +15,8 @@ When a new model has been created it is set as the "current model"
 Use the **`env`** command to see what is currently defined in the project
 
 > INFO : 
-
 > If you prefer you can reuse an existing DSL model 
-
 > You can download a basic DSL model from here : [[http://www.telosys.org/download/models/]]
-
 > After download just unzip the file in the "TelosysTools" folder
 
 ### Create an ENTITY in the current model
