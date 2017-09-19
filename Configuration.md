@@ -26,6 +26,16 @@ If it is recognized as a valid command you can just use the short command name, 
 
 ---
 
+### Configuration for "Atom editor" 
+
+Check where Atom is installed 
+
+Set the executable full path, for example : 
+
+**`EditorCommand = D:/Tools/atom/atom.exe $FILE`**
+
+---
+
 ### Configuration for "Sublime Text" 
 
 Check if Sublime Text is defined in "PATH" (and hence usable from everywhere)
