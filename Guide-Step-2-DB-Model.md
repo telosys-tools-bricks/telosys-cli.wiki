@@ -65,3 +65,12 @@ You can use **`cdb`** with or without the database id :
 Once you have validated the connection to the database you are ready to generate the model.
 
 To create a new "db model" use the **`ndbm`** command (**New DB Model**)
+
+### Commands summary
+* **`edb`** Edit DB
+* **`ldb`** List DB
+* **`cdb`** Check DB
+* **`ndbm`** New DB Model
+
+Use  **`? command-name`** to get help
+ 
