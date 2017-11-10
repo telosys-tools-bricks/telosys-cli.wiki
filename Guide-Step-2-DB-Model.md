@@ -36,6 +36,14 @@ Define the following information used to retrieve the JDBC METADATA ( in the **`
 * **`table-name-exclude`** a pattern to exclude some tables
 * **`table-name-include`** a pattern to include some tables
 
+### Provide the JDBC driver
+
+Telosys needs a JDBC driver to be able to connect to the database.
+
+So put the ".jar" file containing the JDBC driver class in the "lib" folder.
+
+For example, for a "Derby" database put the "derbylient.jar" in "TelosysTools/lib".
+
 ### Generate your model
 
 
