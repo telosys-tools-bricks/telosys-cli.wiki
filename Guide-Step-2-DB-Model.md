@@ -36,6 +36,11 @@ Define the following information used to retrieve the JDBC METADATA ( in the **`
 * **`table-name-exclude`** a pattern to exclude some tables (usually void)
 * **`table-name-include`** a pattern to include some tables (usually void)
 
+### List the defined databases
+
+To see all databases currently defined you can use the **`ldb`** command (List DB)
+
+
 ### Provide the JDBC driver
 
 Telosys needs a JDBC driver to be able to connect to the database.
