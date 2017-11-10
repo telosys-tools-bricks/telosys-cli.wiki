@@ -3,7 +3,7 @@
 
 This step describe how to create a new model from an existing database.
 
-Ensure your home directory is defined and the project has been initialized
+Before continuing ensure your home directory is defined and the project has been initialized.
 
 ### Configure your database
 
