@@ -9,7 +9,7 @@ Before continuing ensure your home directory is defined and the project has been
 
 Edit the  **`databases.dbcfg`** XML file to define a new database configuration.
 
-Launch the external editor with the **`edb`** (Edit DB) command in Telosys-CLI or if you are in your prefered editor (Atom, VSCode, etc) just open the **`databases.dbcfg`** file.
+Launch the external editor with the **`edb`** (**Edit DB**) command in Telosys-CLI or if you are in your prefered editor (Atom, VSCode, etc) just open the **`databases.dbcfg`** file.
 
 In **`databases.dbcfg`** add a new **`<db>`** tag with all the expected information (use the examples of databases configuration available in the commented lines of the file).
 
@@ -38,7 +38,7 @@ Define the following information used to retrieve the JDBC METADATA ( in the **`
 
 ### List the defined databases
 
-To see all databases currently defined you can use the **`ldb`** command (List DB)
+To see all databases currently defined you can use the **`ldb`** command (**List DB**)
 
 
 ### Provide the JDBC driver
@@ -53,13 +53,15 @@ For example, for a "Derby" database put the "derbylient.jar" in "TelosysTools/li
 
 Once the database is defined in the **`databases.dbcfg`** file and its driver **`.jar`** file is available in the **"lib"** folder you can check the connection.
 
-To check the connection use the **`cdb`** command (Check DB)
+To check the connection use the **`cdb`** command (**Check DB**)
 
 You can use **`cdb`** with or without the database id : 
 * **`cdb`** without argument will check the default database 
-* **`cdb 1`** without argument will check the database with id "1"
+* **`cdb 2`** with argument "2" will check the database with id "2"
 
 
 ### Generate your model
 
 Once you have validated the connection to the database you are ready to generate the model.
+
+To create a new "db model" use the **`ndbm`** command (**New DB Model**)
