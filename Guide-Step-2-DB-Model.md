@@ -51,6 +51,13 @@ For example, for a "Derby" database put the "derbylient.jar" in "TelosysTools/li
 
 ### Check the database connection
 
+Once the database is defined in the **`databases.dbcfg`** file and its driver **`.jar`** file is available in the **"lib"** folder you can check the connection.
+
+To check the connection use the **`cdb`** command (Check DB)
+
+You can use **`cdb`** with or without the database id : 
+* **`cdb`** without argument will check the default database 
+* **`cdb 1`** without argument will check the database with id "1"
 
 
 ### Generate your model
