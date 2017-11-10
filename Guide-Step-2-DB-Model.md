@@ -26,7 +26,7 @@ If you plan to generate code for JPA you can also define :
 Set the following JDBC properties ( in a **`<property>`** tag ) : 
 * property name **`user`** the database user 
 * property name **`password`** the database user's password
-* if necessary any other JDBC specific properties required by your database
+* if necessary you can define any other JDBC specific properties required by your database
 
 Define the following information used to retrieve the JDBC METADATA ( in the **`<metadata>`** tag ): 
 * **`catalog`** the database catalog to be used if any ("" for void, "!" for null)
