@@ -19,7 +19,7 @@ For each database you must define the following attributes :
 * **`driver`** the JDBC driver class name 
 * **`url`** the JDBC URL to access the database
 
-If you plan to generate code for JPA also define : 
+If you plan to generate code for JPA you can also define : 
 * **`typeName`** the type of database (eg "POSTGRESQL", "DERBY", "H2", "ORACLE", etc)
 * **`dialect`** the JPA dialect (eg "org.hibernate.dialect.MySQLDialect")
 
