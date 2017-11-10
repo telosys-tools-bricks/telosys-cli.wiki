@@ -11,7 +11,7 @@ Edit the  **`databases.dbcfg`** XML file to define a new database configuration.
 
 Launch the external editor with the **`edb`** (Edit DB) command in Telosys-CLI or if you are in your prefered editor (Atom, VSCode, etc) just open the **`databases.dbcfg`** file.
 
-In **`databases.dbcfg`** just add a new **`<db>`** tag with all the expected information.
+In **`databases.dbcfg`** add a new **`<db>`** tag with all the expected information.
 
 For each database you must define the following attributes : 
 * **`id`** an integer that identifies the database (from 0 to N)
