@@ -16,10 +16,12 @@ For each database you must define the following attributes :
 * **`name`** the database name (just for information, you can use any name)
 * **`driver`** the JDBC driver class name 
 * **`url`** the JDBC URL to access the database
+
 plus the following JDBC properties ( in a **`<property>`** tag ) : 
 * property name **`user`** the database user 
 * property name **`password`** the database user's password
 * if necessary any other JDBC specific properties required by your database
+
 plus the following information used to retrieve the JDBC METADATA ( in the **`<metadata>`** tag ): 
 * **`catalog`** the database catalog to be used (if any)
 * **`schema`** the database schema to be used (the schema containing the tables you want to use)
