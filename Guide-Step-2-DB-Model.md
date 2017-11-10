@@ -29,8 +29,8 @@ plus the following JDBC properties ( in a **`<property>`** tag ) :
 * if necessary any other JDBC specific properties required by your database
 
 plus the following information used to retrieve the JDBC METADATA ( in the **`<metadata>`** tag ): 
-* **`catalog`** the database catalog to be used (if any)
-* **`schema`** the database schema to be used (the schema containing the tables you want to use)
+* **`catalog`** the database catalog to be used if any ("" for void, "!" for null)
+* **`schema`** the database schema containing the tables you want to use ("" for void, "!" for null)
 * **`table-name-pattern`** the pattern to filter the tables names (eg "%" for all tables )
 * **`table-types`** the type of tables to be used (eg "TABLE VIEW", "TABLE", "VIEW")
 * **`table-name-exclude`** a pattern to exclude some tables
