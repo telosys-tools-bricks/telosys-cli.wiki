@@ -66,6 +66,10 @@ Once you have validated the connection to the database you are ready to generate
 
 To create a new "db model" use the **`ndbm`** command (**New DB Model**)
 
+You can use **`ndbm`** with or without the database id : 
+* **`ndbm`** without argument will create a model from the default database 
+* **`ndbm 2`** with argument "2" will create a model from the database with id "2"
+
 ### Commands summary
 * **`edb`** Edit DB
 * **`ldb`** List DB
