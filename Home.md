@@ -19,10 +19,10 @@ User guide :
 
  1. [[ Init | Guide Step 1 Init]]
 
- 2. Model :  [[ DSL Model |Guide Step 2 DSL Model]] or [[ DB Model | Guide Step 2 DB Model]] 
+ 2. Create a new model :  [[ DSL Model |Guide Step 2 DSL Model]] or [[ DB Model | Guide Step 2 DB Model]] 
 
- 3. [[ Templates | Guide Step 3 Templates ]]
+ 3. Get [[ Templates bundles | Guide Step 3 Templates ]]
 
- 4. [[ Generation | Guide Step 4 Generation]]
+ 4. [[ Code generation | Guide Step 4 Generation]]
 
 
