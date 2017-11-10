@@ -33,8 +33,8 @@ Define the following information used to retrieve the JDBC METADATA ( in the **`
 * **`schema`** the database schema containing the tables you want to use ("" for void, "!" for null)
 * **`table-name-pattern`** the pattern to filter the tables names (eg "%" for all tables )
 * **`table-types`** the type of tables to be used (eg "TABLE VIEW", "TABLE", "VIEW")
-* **`table-name-exclude`** a pattern to exclude some tables
-* **`table-name-include`** a pattern to include some tables
+* **`table-name-exclude`** a pattern to exclude some tables (usually void)
+* **`table-name-include`** a pattern to include some tables (usually void)
 
 ### Provide the JDBC driver
 
