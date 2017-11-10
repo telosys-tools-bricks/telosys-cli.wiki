@@ -5,22 +5,26 @@ Ensure your home directory is defined and the project has been initialized
 
 ### Configure your database
 
-Edit the  **`databases.dbcfg`** file to define a new database configuration.
+Edit the  **`databases.dbcfg`** XML file to define a new database configuration.
 
 Launch the external editor with the **`edb`** (Edit DB) command or if you are in your prefered editor (Atom, VSCode, etc) just open the **`databases.dbcfg`** file.
 
-In the **`databases.dbcfg`** XML file just add a new **`<db>`** tag with all the expected information.
+In **`databases.dbcfg`** just add a new **`<db>`** tag with all the expected information.
 
 For each database you must define the following attributes : 
 * **`id`** that identifies the database 
 * **`name`** the database name 
 * **`driver`** the JDBC driver class name 
 * **`url`** the JDBC URL to access the database
-and the following JDBC properties ( in a **`<property>`** tag )
+plus the following JDBC properties ( in a **`<property>`** tag ) : 
 * property name **`user`** the database user 
 * property name **`password`** the database user's password
 * if necessary any other JDBC specific properties required by your database
-
+plus the following information used to retrieve the JDBC METADATA ( in the **`<metadata>`** tag ): 
+* **`catalog`** the database catalog to be used (if any)
+* **`schema`** the database schema to be used (the schema containing the tables you want to use)
+* **`table-name-pattern`** the pattern to filter the tables names ( "%" for all tables )
+* **`table-types`** the type of tables to be used ( "TABLE VIEW" for "TABLE" and "VIEW" types )
  
 
 
