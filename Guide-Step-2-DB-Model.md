@@ -12,7 +12,7 @@ Launch the external editor with the **`edb`** (Edit DB) command in Telosys-CLI o
 In **`databases.dbcfg`** just add a new **`<db>`** tag with all the expected information.
 
 For each database you must define the following attributes : 
-* **`id`** that identifies the database 
+* **`id`** an integer that identifies the database (from 0 to N)
 * **`name`** the database name 
 * **`driver`** the JDBC driver class name 
 * **`url`** the JDBC URL to access the database
