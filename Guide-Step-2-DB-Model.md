@@ -44,6 +44,10 @@ So put the **".jar" file** containing the **JDBC driver class** in the **"lib"**
 
 For example, for a "Derby" database put the "derbylient.jar" in "TelosysTools/lib".
 
+### Check the database connection
+
+
+
 ### Generate your model
 
-
+Once you have validated the connection to the database you are ready to generate the model.
