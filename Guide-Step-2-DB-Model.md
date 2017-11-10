@@ -33,9 +33,8 @@ plus the following information used to retrieve the JDBC METADATA ( in the **`<m
 * **`schema`** the database schema to be used (the schema containing the tables you want to use)
 * **`table-name-pattern`** the pattern to filter the tables names ( "%" for all tables )
 * **`table-types`** the type of tables to be used ( "TABLE VIEW" for "TABLE" and "VIEW" types )
- 
-
-
+* **`table-name-exclude`** a pattern to exclude some tables
+* **`table-name-include`** a pattern to include some tables
 
 ### Generate your model
 
