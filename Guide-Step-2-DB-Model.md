@@ -40,7 +40,7 @@ Define the following information used to retrieve the JDBC METADATA ( in the **`
 
 Telosys needs a JDBC driver to be able to connect to the database.
 
-So put the ".jar" file containing the JDBC driver class in the "lib" folder.
+So put the **".jar" file** containing the **JDBC driver class** in the **"lib"** folder.
 
 For example, for a "Derby" database put the "derbylient.jar" in "TelosysTools/lib".
 
