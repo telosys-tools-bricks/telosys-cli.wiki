@@ -13,7 +13,7 @@ In **`databases.dbcfg`** just add a new **`<db>`** tag with all the expected inf
 
 For each database you must define the following attributes : 
 * **`id`** an integer that identifies the database (from 0 to N)
-* **`name`** the database name 
+* **`name`** the database name (just for information, you can use any name)
 * **`driver`** the JDBC driver class name 
 * **`url`** the JDBC URL to access the database
 plus the following JDBC properties ( in a **`<property>`** tag ) : 
