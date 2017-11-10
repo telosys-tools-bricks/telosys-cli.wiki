@@ -20,15 +20,15 @@ For each database you must define the following attributes :
 * **`url`** the JDBC URL to access the database
 
 If you plan to generate code for JPA also define : 
-* **`typeName`** the type of database 
+* **`typeName`** the type of database (eg "POSTGRESQL", "DERBY", "H2", "ORACLE", etc)
 * **`dialect`** the JPA dialect (eg "org.hibernate.dialect.MySQLDialect")
 
-plus the following JDBC properties ( in a **`<property>`** tag ) : 
+Set the following JDBC properties ( in a **`<property>`** tag ) : 
 * property name **`user`** the database user 
 * property name **`password`** the database user's password
 * if necessary any other JDBC specific properties required by your database
 
-plus the following information used to retrieve the JDBC METADATA ( in the **`<metadata>`** tag ): 
+Define the following information used to retrieve the JDBC METADATA ( in the **`<metadata>`** tag ): 
 * **`catalog`** the database catalog to be used if any ("" for void, "!" for null)
 * **`schema`** the database schema containing the tables you want to use ("" for void, "!" for null)
 * **`table-name-pattern`** the pattern to filter the tables names (eg "%" for all tables )
