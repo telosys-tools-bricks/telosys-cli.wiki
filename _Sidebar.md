@@ -1,4 +1,4 @@
-# Telosys CLI
+# [[ Telosys CLI |Home]]
 * [[ Installation |Setup]]
 * [[ Configuration |Configuration]]
 * [[ Main commands |Commands]]
