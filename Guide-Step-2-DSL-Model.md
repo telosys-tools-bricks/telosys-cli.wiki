@@ -1,4 +1,4 @@
-# Telosys User Guide - Step #2 - DSL Model
+# Telosys User Guide - DSL Model
 
 ### Create a DSL Model
 
