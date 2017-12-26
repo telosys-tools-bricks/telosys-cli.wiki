@@ -1,5 +1,5 @@
 
-# Telosys User Guide - Step #2 - DB Model
+# Telosys User Guide - DB Model
 
 This step describe how to create a new model from an existing database.
 
