@@ -1,4 +1,4 @@
-# Telosys User Guide - Step #3 - Bundles and templates
+# Telosys User Guide - Templates
 
 Once you have a model you need templates to generate your code.
 
