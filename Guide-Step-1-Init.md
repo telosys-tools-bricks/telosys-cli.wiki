@@ -1,4 +1,4 @@
-# Telosys User Guide - Step #1
+# Telosys User Guide - Project initialization
 
 ### At the beginning 
 
