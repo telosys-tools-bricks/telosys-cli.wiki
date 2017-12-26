@@ -1,7 +1,7 @@
 # [[ Telosys CLI |Home]]
 * [[ Installation |Setup]]
 * [[ Configuration |Configuration]]
-* [[ Main commands |Commands]]
+* [[ Commands |Commands]]
 * User guide : 
    * [[ Project initialization| Guide Step 1 Init]]
    * Model initialization :  
