@@ -1,4 +1,4 @@
-# Telosys User Guide - Step #4 - Code generation
+# Telosys User Guide - Code generation
 
 Once you have a valid model and a least a bundle of templates, you are ready to generate your code.
 
