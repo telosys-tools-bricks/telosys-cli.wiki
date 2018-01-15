@@ -9,7 +9,7 @@ You can check it with `java -version`
 
 1) With your browser download the ZIP file ('telosys-cli-x.x.x-xxx.zip')
 
-   from the download site : [[http://www.telosys.org/download/telosys-cli/]]
+   from the web site : [[http://www.telosys.org/cli.html]]
 
 2) Unzip `telosys-cli-x.x.x-xxx.zip` with your favorite zip tool
 
@@ -25,7 +25,7 @@ You can check it with `java -version`
 
 1) Download the ZIP file ('telosys-cli-x.x.x-xxx.zip')
 
-   from the download site : [[http://www.telosys.org/download/telosys-cli/]]
+   from the web site : [[http://www.telosys.org/cli.html]]
 
    with a browser or with the wget command 
 
