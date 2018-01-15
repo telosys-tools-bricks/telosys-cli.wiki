@@ -39,7 +39,11 @@ You can check it with `java -version`
 
    `chmod 777 tt tl`
 
-4) Now you can run Telosys-CLI with the **`tt`** shell script
+4) Set the **PATH** variable in order to be able to use the Telosys commands from everywhere
+
+   `export PATH=$PATH:/path/to/telosys`
+
+5) Now you can run Telosys-CLI with the **`tt`** shell script
 
    **`tt`**
 
