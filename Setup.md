@@ -21,6 +21,12 @@ You can check it with `java -version`
 
    **`tt`**
 
+5) You can also create a shortcut on your desktop 
+
+General shortcut : `X:\path\to\telosys\tt.bat`
+
+Shortcut with a specific working folder : `X:\path\to\telosys\tt.bat -h X:\my\folder`
+
 ## Setup for Unix/Linux : 
 
 1) Download the ZIP file ('telosys-cli-x.x.x-xxx.zip')
