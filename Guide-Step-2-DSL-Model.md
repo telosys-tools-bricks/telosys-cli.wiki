@@ -16,7 +16,7 @@ Use the **`env`** command to see what is currently defined in the project
 
 > INFO :   
 > If you prefer you can reuse an existing DSL model (instead of creating a new one from scratch).
-> For that you can download a basic DSL model from here : [[http://www.telosys.org/download/models/]]   
+> For that you can download a basic DSL model from here : [[http://www.telosys.org/download/models-v3/]]   
 > After download just unzip the file in the "TelosysTools" folder  
 
 ### Create an ENTITY in the current model
